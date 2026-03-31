@@ -2,6 +2,10 @@
 
 A full-stack Progressive Web App built with Node.js, Express, jQuery, Bootstrap, Handlebars, and SQLite (sql.js).
 
+
+
+
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=RayMiles94&repo=picaflow)
 ---
 
 ## 🚀 Quick Start
